@@ -4,8 +4,8 @@ SparselyGatedMoE - MoE family, decoder-only byte-level language model, standardi
 
 ## Status
 
-- Verification level: **Reviewed**
-- Failure class: Experiment Incomplete: not run yet
+- Verification level: **Runnable**
+- Failure class: Architecture Unsuitable: not a causal language model (later tokens change earlier outputs, leak 2.3e-01)
 
 ## Provenance
 
@@ -20,7 +20,11 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 
 ## Results
 
-- No results yet.
+- Parameters: 111.45 M
+- Causality check: FAIL (largest change of earlier outputs 2.3e-01)
+- Overfit check (4 x 256 bytes): 5.658 -> 0.128 nats, pass
+- Peak GPU memory at length 2048 (batch 1): train 673 MB, inference 334 MB
+- Peak GPU memory at length 8192 (batch 1): train 4857 MB, inference 1868 MB
 
 ## Tests
 

@@ -1,0 +1,24 @@
+{
+ "model": "moe",
+ "repo": "(new) lucidrains/mixture-of-experts",
+ "target_repo": "LM_Dec_MoE_SparselyGatedMoE",
+ "category": "MoE",
+ "upstream": "lucidrains/mixture-of-experts (MIT)",
+ "unified": [
+  "8 experts, hidden 4x, in a causal decoder written here; aux loss not added"
+ ],
+ "torch": "2.5.1+cu124",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "stage": "overfit",
+ "started": "2026-11-30 14:11:08",
+ "smoke": false,
+ "first_ce": 5.657508373260498,
+ "last_ce": 0.12752322852611542,
+ "passed": true,
+ "pass_loss": 0.5,
+ "steps": 400,
+ "seconds": 8.9,
+ "lr": 0.001,
+ "note": "overfit uses Adam 1e-3 on 4 x 256 bytes; only an implementation check",
+ "bf16": true
+}
